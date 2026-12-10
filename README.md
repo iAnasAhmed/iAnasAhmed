@@ -1,16 +1,26 @@
-### Hello, I'm Anas Ahmed 👨🏻‍💻
-<!-- <img src="https://komarev.com/ghpvc/?username=iAnasAhmed&label=Profile%20views&color=blue&style=plastic" alt="iAnasAhmed" /> -->
-<p>I'm a MarTech Specialist from Egypt. I build the technical layer marketing runs on and the campaigns that run on top of it bridging the gap between development and performance marketing to craft digital experiences that don't just function flawlessly, but drive measurable business results. Passionate about staying updated with the latest technologies, open to new challenges, and dedicated to continuous learning.</p>
-<h3>Skills:</h3>
-<p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=FFFFFF" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF" />
-  <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=FFFFFF" />
-  <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" />
-  <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" />
-  <img alt="Meta Ads" src="https://img.shields.io/badge/-Meta%20Ads-0866FF?style=flat-square&logo=meta&logoColor=FFFFFF" />
-  <img alt="Google Analytics" src="https://img.shields.io/badge/-Google%20Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=FFFFFF" />
-  <img alt="SEO" src="https://img.shields.io/badge/-SEO%2FSEM-34A853?style=flat-square&logo=googlesearchconsole&logoColor=FFFFFF" />
-  <img alt="Shopify" src="https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=FFFFFF" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=FFFFFF" />
-</p>
+### Anas Ahmed · MarTech Engineer
+
+I build the tracking and data layer that e-commerce marketing runs on: GA4 and GTM, Meta Conversions API, Shopify and courier integrations, and the reports that show which campaigns actually brought in cash. I work with brands in Egypt and the GCC, in Arabic and English.
+
+[Portfolio](https://anasahmed-portfolio.pages.dev) · [CV](https://anasahmed-portfolio.pages.dev/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/ianasahmed)
+
+#### Featured work
+
+| Project | What it does | Code | Case study |
+|---|---|---|---|
+| Consent-first tracking | Browser tags through GTM and GA4, plus Meta CAPI and the GA4 Measurement Protocol on the server, deduplicated | [repo](https://github.com/iAnasAhmed/consent-first-tracking) | [page](https://anasahmed-portfolio.pages.dev/projects/consent-tracking/) |
+| Revenue reconciliation | Matches Shopify COD orders to courier delivery and Meta campaigns, to show how much checkout revenue became cash | [repo](https://github.com/iAnasAhmed/revenue-reconciliation) | [page](https://anasahmed-portfolio.pages.dev/projects/revenue-reconciliation/) |
+| Marketing data pipeline | Meta, TikTok, Snapchat and Shopify exports into one tested daily campaign table | [repo](https://github.com/iAnasAhmed/marketing-data-pipeline) | [page](https://anasahmed-portfolio.pages.dev/projects/marketing-data-pipeline/) |
+| GA4 dbt models | dbt models that turn GA4 events into sessions, a funnel and deduplicated purchases, checked against COD cash | [repo](https://github.com/iAnasAhmed/dbt-ga4-models) | |
+| Commerce operations dashboard | Meta Ads, Shopify and the courier on one screen | [repo](https://github.com/iAnasAhmed/commerce-ops-demo) | [page](https://anasahmed-portfolio.pages.dev/projects/commerce-ops/) |
+| Growth engine | One customer journey across self-hosted Postiz, OpenPanel and useSend | [repo](https://github.com/iAnasAhmed/growth-engine-demo) | [page](https://anasahmed-portfolio.pages.dev/projects/growth-engine/) |
+
+The demos use synthetic data. Client work stays private.
+
+#### Tools
+
+- **Measurement:** GA4, Google Tag Manager, Meta Pixel and Conversions API, server-side tracking, Consent Mode, Microsoft Clarity
+- **Paid media:** Meta Ads, Google Ads, TikTok Ads, Snapchat Ads
+- **Commerce and web:** Shopify, Next.js, React, TypeScript, Node.js, REST APIs, Prisma
+- **Data:** SQL, BigQuery, dbt, DuckDB, Python
+- **Infrastructure:** Cloudflare, Docker, GitHub Actions, Terraform
